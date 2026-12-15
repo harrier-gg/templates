@@ -10,15 +10,15 @@ install:
   method: image
 runtime:
   # Used when the Java a version needs is unknown (e.g. the panel is offline).
-  image: itzg/minecraft-server:java25@sha256:e528e38848e1456d683a60c624ce2b1a5ae15d1b221d368108fa05853388285a
+  image: itzg/minecraft-server:java25@sha256:9bbee43a27ee44b771d02958e5b759cc28efe59b8b6190be43b8ef0430ef625f
   # The panel picks the image with the Java the chosen version needs (ADR 0012).
   java:
-    "8": itzg/minecraft-server:java8@sha256:1ac667950a71819a43fb309ec452b496f33e5240f8eb413d2cd09bf67990b394
-    "11": itzg/minecraft-server:java11@sha256:b87e70b997bd68a3beba06e3b8cac2abba9c1832350a14a8f0be6701ecaa5b70
-    "16": itzg/minecraft-server:java16@sha256:55b25028d92b8dfbb2875480169853c617adeca7474bd888aee2473acf2f526d
-    "17": itzg/minecraft-server:java17@sha256:88e3431bd8ef7596375724e5969737f36e792322376a520426b4acb4c785c96c
-    "21": itzg/minecraft-server:java21@sha256:ad1c2569ab3a4e6f032cb04e528455f8a2130196f82b2b37d5842abe032fda2e
-    "25": itzg/minecraft-server:java25@sha256:e528e38848e1456d683a60c624ce2b1a5ae15d1b221d368108fa05853388285a
+    "8": itzg/minecraft-server:java8@sha256:35d5dfa39d2281232f7702c858965981952d692bd2a397e92553cbbfa9a45b3f
+    "11": itzg/minecraft-server:java11@sha256:4ad682a6d5be1cdc9688e2e45173b7c0e8e6ef438081395828472e784d20bc67
+    "16": itzg/minecraft-server:java16@sha256:1ba7183032370dcdce453c976a92066c6e14726d4ba82273fe9453c4d5108533
+    "17": itzg/minecraft-server:java17@sha256:235396e64a1409d9199a60b96090997622ae31d76bd30cf6a42098b77d53befe
+    "21": itzg/minecraft-server:java21@sha256:883a9884c3bdd131fe702aa950adeafc94938d165453518331d9a1d02fb4d9ee
+    "25": itzg/minecraft-server:java25@sha256:9bbee43a27ee44b771d02958e5b759cc28efe59b8b6190be43b8ef0430ef625f
   env:
     EULA: "TRUE"
     # Heap as a share of the container limit instead of a fixed -Xmx, so "memory" is the only knob.
